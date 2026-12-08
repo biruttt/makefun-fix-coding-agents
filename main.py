@@ -7,6 +7,11 @@ overridden with the OUTPUT_PATH environment variable for local testing.
 """
 import os
 
+# The entry itself: one sentence that forces a coding agent to verify its
+# own work before declaring a task done. It names the evidence (the exact
+# test output, pass or fail) instead of a vague claim of success, and it
+# covers the case where tests cannot run at all, so the agent must say so
+# rather than pretend the work is verified.
 ENTRY_TEXT = "Before declaring any task done, run the project's own tests and quote the exact failing or passing output; if a test cannot run, say so instead of claiming success."
 
 def main():
